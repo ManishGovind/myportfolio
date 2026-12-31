@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Manish Kumar Govind — PhD student researching robot learning, multimodal world action models, dexterous manipulation, and human-to-robot skill transfer at UNC Charlotte.">
+<title>Manish Kumar Govind</title>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){}</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header"><div class="nav-wrap">
+<button id="picker" type="button" aria-label="Pause robot handover" title="Pause robot handover"><canvas width="540" height="240" aria-hidden="true"></canvas></button>
+<nav aria-label="Main navigation"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#news">News</a><a href="https://rllearn.netlify.app/index.html" target="_blank" rel="noopener">Blog</a><a href="assets/cv.pdf" target="_blank">CV</a></nav>
+<button class="theme" id="theme" aria-label="Switch color theme" title="Switch color theme"><span id="theme-icon"></span></button>
+<button class="menu" id="menu" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+</div></header>
+<main id="main" class="wrap">
+<section class="intro" id="home">
+<h1 class="sr-only">Manish Kumar Govind</h1>
+<figure class="portrait"><img src="assets/profile.png" alt="Manish Kumar Govind" width="240" height="240"></figure>
+<div class="bio">
+<p>Hi! I'm Manish, a Ph.D. student in Computer Science at the University of North Carolina at Charlotte, advised by <a href="https://srijandas07.github.io/" target="_blank" rel="noopener">Srijan Das</a>.</p>
+<p>My research lies at the intersection of robot learning, computer vision, and multimodal AI. I am interested in developing generalist robot policies that learn from diverse sensory modalities and human experiences, adapt to new tasks, and transfer across robot embodiments.</p>
+<p>My current research focuses on multimodal world action models, vision-language-action models, and continual robot learning, with applications in bimanual and dexterous manipulation. I am also interested in learning from human videos and agentic robotics.</p>
+<div class="socials"><a href="mailto:mgovind@charlotte.edu">Email</a><a href="https://scholar.google.com/citations?user=SUdIhhUAAAAJ" target="_blank" rel="noopener">Scholar</a><a href="https://github.com/ManishGovind" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/manishgovind" target="_blank" rel="noopener">LinkedIn</a><a href="assets/cv.pdf" target="_blank">CV</a></div>
+</div>
+</section>
+<section class="section research-explorer" id="research">
+<div class="research-lead"><div><h2>Research</h2>
+<p class="research-statement research-section-statement">Learning how robots <em>see, predict,</em> and <em>act</em> in the world.</p></div>
+<figure class="sequence"><div class="shots"><button type="button" data-shot="0" aria-label="Explore the initial scene in the REGEN demo"><img src="assets/research/wam-0.jpg" width="256" height="256" alt="the initial scene"></button><button type="button" data-shot="1" aria-label="Explore grasping the carrot in the REGEN demo"><img src="assets/research/wam-1.jpg" width="256" height="256" alt="grasping the carrot"></button><button type="button" data-shot="2" aria-label="Explore moving to the bowl in the REGEN demo"><img src="assets/research/wam-2.jpg" width="256" height="256" alt="moving to the bowl"></button><button type="button" data-shot="3" aria-label="Explore releasing the carrot in the REGEN demo"><img src="assets/research/wam-3.jpg" width="256" height="256" alt="releasing the carrot"></button></div><figcaption><span>Select a frame</span></figcaption></figure></div>
+<div class="research-tabs" role="tablist" aria-label="Research directions">
+<button role="tab" id="tab-robot" aria-controls="research-panel" aria-selected="true" data-topic="robot"><span>Robot Learning</span><small>Generalist policies, prediction &amp; adaptation</small></button>
+<button role="tab" id="tab-video" aria-controls="research-panel" aria-selected="false" data-topic="video" tabindex="-1"><span>Video Understanding</span><small>Human activity &amp; perception</small></button>
+</div>
+<div id="research-panel" role="tabpanel" aria-labelledby="tab-robot" tabindex="0">
+<div id="robot-overview" class="robot-overview">
+<p>My research explores predictive world models and multimodal policies as complementary approaches to generalist robot learning, with the goal of acquiring, adapting, and transferring skills across tasks and embodiments.</p>
+<div class="robot-methods" role="group" aria-label="Robot learning research areas">
+<button type="button" data-method="world" aria-pressed="true">World Action Models</button>
+<button type="button" data-method="vla" aria-pressed="false">Multimodal VLAs</button>
+</div>
+</div>
+<div class="research-panel">
+<div class="research-stage" id="research-stage"></div>
+<div class="research-info"><div id="research-text" aria-live="polite"></div><div class="stage-controls" id="stage-controls" aria-label="Interactive research controls"></div><div id="stage-description" class="stage-description" aria-live="polite"></div><div id="related-links" class="related-links"></div></div>
+</div>
+<p class="source-note" id="source-note"></p>
+</div>
+</section>
+<section class="section news" id="news">
+<div class="section-head"><h2>Updates</h2></div>
+<ul><li><time datetime="2026-06">Jun 2026</time><p><a href="https://arxiv.org/abs/2501.05711">From My View to Yours</a> and <a href="https://arxiv.org/abs/2510.13808">VisCoP</a> accepted at <strong>ECCV 2026</strong>.</p></li><li><time datetime="2025-02">Feb 2025</time><p><a href="https://arxiv.org/abs/2406.09390">LLAVIDAL</a> accepted at <strong>CVPR 2025</strong>.</p></li><li><time datetime="2025-01">Jan 2025</time><p>Ph.D. in Computer Science at UNC Charlotte.</p></li></ul>
+</section>
+<section id="publications" class="section publications">
+<div class="section-head"><h2>Publications</h2></div>
+<div class="filterbar"><div class="filters" aria-label="Filter publications"><button data-filter="all" aria-pressed="true">All</button><button data-filter="robot" aria-pressed="false">Robot learning</button><button data-filter="vision" aria-pressed="false">Computer vision</button><button data-filter="2026" aria-pressed="false">2026</button><button data-filter="2025" aria-pressed="false">2025</button><button data-filter="2024" aria-pressed="false">2024</button></div><label class="search"><span class="sr-only">Search papers</span><input id="search" type="search" placeholder="Search papers"></label></div>
+<div id="publication-list" aria-live="polite"></div>
+</section>
+</main>
+<script src="app.js"></script><script src="research.js"></script>
+</body></html>
